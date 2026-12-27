@@ -1,0 +1,40 @@
+{
+  "clientName": "قصر الفنون",
+  "logoText": "QS",
+  "slug": "Qasr_AlFunun",
+  "brandColor": "#B78B6A",
+  "secondaryColor": "#566562",
+  "whatsappEnabled": false,
+  "whatsappNumber": "",
+  "roomMode": "single",
+  "wallpaperType": "pattern",
+  "panelSizeMeters": {
+    "width": 1.2,
+    "height": 2.9
+  },
+  "rooms": [
+    {
+      "id": "living_room",
+      "nameAr": "غرفة المعيشة",
+      "defaultYaw": 0.0,
+      "defaultPitch": 0.0,
+      "defaultZoom": 20,
+      "wallDimensions": {
+        "totalWidth": 4.2,
+        "centerTvPanelWidth": 2.16,
+        "sideShelfPanelWidth": 0.97,
+        "groundFloorHeight": 3.0,
+        "doubleHeightTotal": 6.55
+      },
+      "hotspots": [],
+      "designs": [
+        {
+          "code": "QST001",
+          "label": "QST001",
+          "panorama": "./panoramas/living_room/QST001.webp",
+          "thumbnail": "./thumbnails/QST001.webp"
+        }
+      ]
+    }
+  ]
+}
